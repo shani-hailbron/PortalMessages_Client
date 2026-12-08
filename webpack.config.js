@@ -169,7 +169,7 @@ module.exports = ({ sviva }) => {
 
     plugins: [
       new ModuleFederationPlugin({
-        name: "PortalChadashotAndIdkunim_Client",//name as it will shown in host's remotes array
+        name: "PortalMessages_Client",//name as it will shown in host's remotes array
         filename: "remoteEntry.js",
         exposes: {
 

@@ -6,8 +6,8 @@ import { MESSAGES_PAGE_URL } from './utils/Dec';
 import MessagesDataProvider from './context/MessagesDataContext';
 import { UserContextProvider } from './context/UserContext';
 
-// The app is served under /PortalChadashotAndIdkunim_Client
-const basename = process.env.NODE_ENV !== 'development' ? '/PortalChadashotAndIdkunim_Client' : '';
+// The app is served under /PortalMessages_Client
+const basename = process.env.NODE_ENV !== 'development' ? '/PortalMessages_Client' : '';
 
 const MessagesHomeRoute = () => {
   const navigate = useNavigate();
