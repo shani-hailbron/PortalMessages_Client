@@ -1,0 +1,85 @@
+.message-feedback {
+  align-items: center;
+  background: #f5f7fc;
+  border-radius: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 16px;
+  justify-content: space-between;
+  max-width: 100%;
+  padding: 20px 24px;
+  width: 720px;
+}
+
+.message-feedback__text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  text-align: right;
+}
+
+.message-feedback__title,
+.message-feedback__subtitle {
+  line-height: normal;
+  margin: 0;
+}
+
+.message-feedback__title {
+  color: #00033d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.message-feedback__subtitle {
+  color: #4a5568;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.message-feedback__actions {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 12px;
+}
+
+.message-feedback__button {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #006aff;
+  border-radius: 8px;
+  color: #006aff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  height: 48px;
+  line-height: 1.25;
+  padding: 12px 24px;
+}
+
+.message-feedback__button:hover {
+  background: #f0f6fd;
+}
+
+.message-feedback__button:focus-visible,
+.message-feedback__ask:focus-visible {
+  outline: 2px solid #1687ff;
+  outline-offset: 2px;
+}
+
+.message-feedback__ask {
+  color: #006aff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.message-feedback__ask:hover {
+  text-decoration: underline;
+}

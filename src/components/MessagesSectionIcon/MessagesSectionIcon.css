@@ -1,0 +1,60 @@
+.messages-section-icon {
+  align-items: center;
+  background: #ebf3ff;
+  border-radius: 100px;
+  display: inline-flex;
+  flex: 0 0 40px;
+  height: 40px;
+  justify-content: center;
+  overflow: hidden;
+  width: 40px;
+}
+
+.messages-section-icon__art {
+  display: block;
+  height: 28px;
+  position: relative;
+  width: 28px;
+}
+
+.messages-section-icon__page,
+.messages-section-icon__bar,
+.messages-section-icon__mark {
+  box-sizing: border-box;
+  position: absolute;
+}
+
+.messages-section-icon__page {
+  background: #fff;
+  border: 1.313px solid #101c4b;
+  border-radius: 3.109px;
+  height: 22.75px;
+  left: 3.15px;
+  top: 0.88px;
+  width: 18.2px;
+}
+
+.messages-section-icon__bar {
+  background: #006aff;
+  border: 1.313px solid #101c4b;
+  border-radius: 1.922px;
+  height: 3.413px;
+  left: 5.99px;
+  top: 17.37px;
+  width: 12.513px;
+}
+
+/* The mark svg is drawn with its stroke bleeding outside the 6.584 × 7.963 box */
+.messages-section-icon__mark {
+  height: 7.963px;
+  left: 8.84px;
+  top: 8.27px;
+  width: 6.584px;
+}
+
+.messages-section-icon__mark svg {
+  display: block;
+  left: -4.87%;
+  position: absolute;
+  top: -5.91%;
+}

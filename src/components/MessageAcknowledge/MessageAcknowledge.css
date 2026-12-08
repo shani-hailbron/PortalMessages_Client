@@ -1,0 +1,83 @@
+.message-ack {
+  align-items: center;
+  border-radius: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 16px;
+  justify-content: space-between;
+  max-width: 100%;
+  padding: 20px 24px;
+  width: 720px;
+}
+
+.message-ack--pending {
+  background: #fff5e5;
+}
+
+.message-ack--confirmed {
+  background: #e8f7eb;
+}
+
+.message-ack__text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  text-align: right;
+}
+
+.message-ack__title,
+.message-ack__subtitle,
+.message-ack__confirmed {
+  line-height: normal;
+  margin: 0;
+}
+
+.message-ack__title {
+  color: #00033d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.message-ack__subtitle {
+  color: #4a5568;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.message-ack__confirmed {
+  color: #218c40;
+  flex: 0 0 auto;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.message-ack__button {
+  align-items: center;
+  background: #006aff;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  height: 48px;
+  justify-content: center;
+  line-height: 1.25;
+  padding: 12px 24px;
+  white-space: nowrap;
+}
+
+.message-ack__button:hover {
+  background: #0058d6;
+}
+
+.message-ack__button:focus-visible {
+  outline: 2px solid #1687ff;
+  outline-offset: 2px;
+}

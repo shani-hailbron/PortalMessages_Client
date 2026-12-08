@@ -1,0 +1,31 @@
+.messages-status {
+  color: #5878a4;
+  font-size: 14px;
+  margin: 12px auto;
+  text-align: center;
+}
+
+.messages-status--error {
+  align-items: center;
+  color: #9c362b;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.messages-status__retry {
+  background: #fff;
+  border: 1px solid #e1aaa5;
+  border-radius: 6px;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 8px 12px;
+}
+
+.messages-status--action-error {
+  color: #9c362b;
+  margin: 0;
+  text-align: right;
+}

@@ -1,0 +1,134 @@
+.message-row {
+  align-items: flex-start;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 auto;
+  font-family: Rubik, Arial, sans-serif;
+  gap: 12px;
+  margin: 0;
+  padding: 12px;
+  text-align: right;
+  transition: background-color 120ms ease;
+  width: 100%;
+}
+
+.message-row:hover {
+  background: #f0f6fd;
+}
+
+.message-row:focus-visible {
+  background: #f0f6fd;
+  box-shadow: inset 0 0 0 2px #0068f5;
+  outline: 0;
+}
+
+.message-row--selected,
+.message-row--selected:hover {
+  background: #f0f6fd;
+  border-right: 3px solid #006aff;
+}
+
+/* Bereavement: neutral, no blue */
+.message-row--bereavement:hover,
+.message-row--bereavement:focus-visible {
+  background: #f5f7fa;
+}
+
+.message-row--bereavement.message-row--selected,
+.message-row--bereavement.message-row--selected:hover {
+  background: #e2e8f0;
+  border-right-color: #4a5568;
+}
+
+.message-row__text {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.message-row__title-row,
+.message-row__meta-row {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.message-row__dot {
+  display: block;
+  flex: 0 0 8px;
+  height: 8px;
+  width: 8px;
+}
+
+.message-row__dot svg {
+  display: block;
+}
+
+.message-row__title {
+  color: #5878a4;
+  flex: 1 1 0;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.message-row--unread .message-row__title {
+  color: #00033d;
+  font-weight: 500;
+}
+
+.message-row__meta,
+.message-row__time {
+  color: #4a5568;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.message-row__meta {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.message-row__time {
+  flex: 0 0 auto;
+}
+
+.message-row__important {
+  background: #e0edfb;
+  border-radius: 999px;
+  color: #006aff;
+  flex: 0 0 auto;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 14px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+
+.message-row__preview {
+  color: #4a5568;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+}

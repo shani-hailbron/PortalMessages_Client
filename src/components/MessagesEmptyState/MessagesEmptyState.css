@@ -1,0 +1,59 @@
+.messages-empty-state {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  max-width: 100%;
+  padding: 48px 24px;
+  text-align: center;
+  width: 560px;
+}
+
+.messages-empty-state__illustration {
+  display: block;
+  flex: 0 0 160px;
+}
+
+.messages-empty-state__title {
+  color: #0c3058;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.messages-empty-state__text {
+  color: #5878a4;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 440px;
+}
+
+.messages-empty-state__action {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #006aff;
+  border-radius: 8px;
+  color: #006aff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  height: 48px;
+  line-height: 1.25;
+  padding: 12px 24px;
+}
+
+.messages-empty-state__action:hover {
+  background: #f0f6fd;
+}
+
+.messages-empty-state__action:focus-visible {
+  outline: 2px solid #1687ff;
+  outline-offset: 2px;
+}

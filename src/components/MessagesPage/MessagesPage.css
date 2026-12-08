@@ -1,0 +1,185 @@
+.messages-page {
+  background: #ebf3ff;
+  box-sizing: border-box;
+  color: #0c3058;
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  font-family: Rubik, Arial, sans-serif;
+  gap: 24px;
+  min-height: 100vh;
+  padding: 32px 112px 40px;
+  text-align: right;
+}
+
+.messages-page *,
+.messages-page *::before,
+.messages-page *::after {
+  box-sizing: border-box;
+}
+
+.messages-page > * {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1584px;
+  width: 100%;
+}
+
+.messages-page__header {
+  align-items: center;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  min-height: 40px;
+}
+
+.messages-page__title {
+  color: #0c3058;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.messages-page__actions {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.messages-page__new {
+  align-items: center;
+  background: #006aff;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  height: 40px;
+  justify-content: center;
+  line-height: 1.25;
+  padding: 12px 24px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.messages-page__new:hover {
+  background: #0058d6;
+}
+
+.messages-page__new:focus-visible {
+  outline: 2px solid #1687ff;
+  outline-offset: 2px;
+}
+
+.messages-search {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #a0aec0;
+  border-radius: 8px;
+  color: #0c3058;
+  direction: ltr;
+  display: flex;
+  gap: 8px;
+  height: 40px;
+  padding: 8px 12px;
+  width: 240px;
+}
+
+.messages-search svg {
+  display: block;
+  flex: 0 0 24px;
+}
+
+.messages-search input {
+  background: transparent;
+  border: 0;
+  color: #0c3058;
+  direction: rtl;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.25;
+  min-width: 0;
+  outline: 0;
+  padding: 0;
+  text-align: right;
+  width: 100%;
+}
+
+.messages-search input::placeholder {
+  color: #8e929f;
+  opacity: 1;
+}
+
+.messages-search:focus-within {
+  border-color: #1687ff;
+  box-shadow: 0 0 0 2px rgba(22, 135, 255, .18);
+}
+
+.messages-page__filters {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 32px;
+}
+
+/* Viewport minus the portal header (72) and the page's own head, filters and paddings */
+.messages-page__body {
+  display: flex;
+  gap: 24px;
+  height: max(480px, calc(100vh - 72px - 224px));
+  min-height: 0;
+}
+
+@media (max-width: 1440px) {
+  .messages-page {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+
+  .messages-page__body .messages-list:not(.messages-list--wide) {
+    flex-basis: 420px;
+    width: 420px;
+  }
+}
+
+@media (max-width: 960px) {
+  .messages-page {
+    gap: 16px;
+    padding: 24px 16px;
+  }
+
+  .messages-page__header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .messages-search {
+    flex: 1 1 auto;
+    width: auto;
+  }
+
+  .messages-page__body {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .messages-page__body .messages-list,
+  .messages-page__body .messages-list:not(.messages-list--wide) {
+    flex-basis: auto;
+    height: 480px;
+    width: 100%;
+  }
+
+  .messages-page__body .reading-pane {
+    flex: 0 0 auto;
+    height: 80vh;
+  }
+}

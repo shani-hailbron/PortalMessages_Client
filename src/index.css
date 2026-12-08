@@ -1,0 +1,178 @@
+html,body{
+  height:97vh;
+}
+
+body {
+  font-family: 'Rubik';
+  margin: 0;
+  text-align: center;
+}
+
+.container {
+  font-size: 1.5rem;
+  margin: auto;
+}
+
+.main-container{
+  position: relative;
+}
+
+.messages-visually-hidden {
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: Heebo-Black;
+  src: url(assets/fonts/HEEBO/Heebo-Black.ttf);
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: Heebo-Bold;
+  src: url(assets/fonts/HEEBO/Heebo-Bold.ttf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: Heebo-ExtraBold;
+  src: url(assets/fonts/HEEBO/Heebo-ExtraBold.ttf);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Heebo-Light;
+  src: url(assets/fonts/HEEBO/Heebo-Light.ttf);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Heebo-Medium;
+  src: url(assets/fonts/HEEBO/Heebo-Medium.ttf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: Heebo-Regular;
+  src: url(assets/fonts/HEEBO/Heebo-Regular.ttf);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Heebo-Thin;
+  src: url(assets/fonts/HEEBO/Heebo-Thin.ttf);
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-Black.ttf);
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-BlackItalic.ttf);
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-ExtraBold.ttf);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-ExtraBoldItalic.ttf);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-Bold.ttf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-BoldItalic.ttf);
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-SemiBold.ttf');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-SemiBoldItalic.ttf');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-Medium.ttf');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-MediumItalic.ttf');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-Regular.ttf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url(assets/fonts/RUBIK/Rubik-Italic.ttf);
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-Light.ttf');
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url('./assets/fonts/RUBIK/Rubik-LightItalic.ttf');
+  font-weight: 300;
+  font-style: italic;
+}
+
+html::-webkit-scrollbar {width: 12px;}
+html::-webkit-scrollbar-track {box-shadow: inset 0 0 6px rgba(0,0,0,0.3); border-radius: 10px;}
+html::-webkit-scrollbar-thumb {border-radius: 10px;background: #ccc;}
+html::-webkit-scrollbar-thumb:window-inactive {background: rgba(255,0,0,0.4);}
+
+html, body {
+  display: block;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  width: 100%;
+  overscroll-behavior-x: none;
+}

@@ -1,0 +1,170 @@
+.messages-home {
+  background: #fff;
+  border-radius: 16px;
+  box-sizing: border-box;
+  color: #0c3058;
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  font-family: Rubik, Arial, sans-serif;
+  gap: 12px;
+  margin: 20px auto;
+  max-width: 512px;
+  padding: 16px;
+  text-align: right;
+  width: 100%;
+}
+
+.messages-home * {
+  box-sizing: border-box;
+}
+
+.messages-home__header,
+.messages-home__title {
+  align-items: center;
+  display: flex;
+}
+
+.messages-home__header {
+  height: 40px;
+  justify-content: space-between;
+}
+
+.messages-home__title {
+  gap: 12px;
+}
+
+.messages-home__title h2 {
+  color: #0c3058;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.messages-home__all-link {
+  align-items: center;
+  color: #0068f5;
+  display: inline-flex;
+  font-size: 16px;
+  font-weight: 400;
+  gap: 8px;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.messages-home__all-link:hover,
+.messages-home__all-link:focus,
+.messages-home__all-link:visited {
+  color: #0068f5;
+  text-decoration: none;
+}
+
+.messages-home__all-link:focus-visible {
+  outline: 2px solid #1687ff;
+  outline-offset: 2px;
+}
+
+.messages-home__all-link-icon {
+  display: block;
+  flex: 0 0 20px;
+}
+
+.messages-home__list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.messages-home__item {
+  display: flex;
+  flex-direction: column;
+}
+
+.messages-home__divider {
+  display: block;
+  padding: 4px 12px;
+}
+
+.messages-home__divider::before {
+  background: #e2e8f0;
+  content: '';
+  display: block;
+  height: 1px;
+}
+
+/* Hovering a row hides the lines above and below it (the height stays) */
+.messages-home__item:hover > .messages-home__divider,
+.messages-home__item:hover + .messages-home__item > .messages-home__divider {
+  visibility: hidden;
+}
+
+/* Loading – same skeleton language as the home page loading screen */
+.messages-home__skeleton {
+  display: flex;
+  flex-direction: column;
+}
+
+.messages-home__skeleton-row {
+  height: 64px;
+  position: relative;
+}
+
+.messages-home__skeleton-row + .messages-home__skeleton-row {
+  margin-top: 9px;
+}
+
+.messages-home__skeleton-row > span {
+  animation: messages-home-shimmer 1.4s ease-in-out infinite;
+  background: linear-gradient(270deg, #f5f7fa 0%, #e9eef5 50%, #f5f7fa 100%);
+  background-size: 200% 100%;
+  position: absolute;
+}
+
+.messages-home__skeleton-avatar {
+  border-radius: 50%;
+  height: 32px;
+  right: 12px;
+  top: 12px;
+  width: 32px;
+}
+
+.messages-home__skeleton-line {
+  border-radius: 6px;
+  height: 10px;
+  right: 56px;
+}
+
+.messages-home__skeleton-line--title {
+  top: 17px;
+  width: 60%;
+}
+
+.messages-home__skeleton-line--meta {
+  height: 8px;
+  top: 37px;
+  width: 35%;
+}
+
+@keyframes messages-home-shimmer {
+  from { background-position: 0% 0; }
+  to { background-position: 200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .messages-home__skeleton-row > span {
+    animation: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .messages-home {
+    margin: 12px;
+    width: auto;
+  }
+}

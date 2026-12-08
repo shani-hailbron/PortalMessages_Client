@@ -1,0 +1,38 @@
+.messages-toast {
+  align-items: center;
+  background: #171c33;
+  border-radius: 10px;
+  bottom: 32px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, .2);
+  display: flex;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 14px;
+  gap: 24px;
+  left: 50%;
+  padding: 12px 20px;
+  position: fixed;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 50;
+}
+
+.messages-toast__text {
+  color: #fff;
+  font-weight: 400;
+}
+
+.messages-toast__undo {
+  background: transparent;
+  border: 0;
+  color: #8cbfff;
+  cursor: pointer;
+  font-family: Rubik, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0;
+}
+
+.messages-toast__undo:focus-visible {
+  outline: 2px solid #8cbfff;
+  outline-offset: 2px;
+}
